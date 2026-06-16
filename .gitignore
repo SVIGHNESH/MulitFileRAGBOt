@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+.pytest_cache/
+
+# Virtual environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vector database
+chroma_db/
+
+# Documents / data
+docs/
+*.pdf
+*.docx
+*.txt
+*.csv
+
+# Ollama models cache
+ollama_models/
